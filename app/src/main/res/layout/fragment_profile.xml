@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:background="@color/white"
+    android:layout_height="match_parent">
+
+    <!-- Enhanced Top Half Background with Gradient -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+
+        android:background="@drawable/enhanced_profile_header_gradient" />
+
+    <!-- Decorative Elements -->
+    <View
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="30dp"
+        android:layout_gravity="top|end"
+        android:background="@drawable/floating_circle_1"
+        android:alpha="0.2" />
+
+    <View
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="100dp"
+        android:layout_marginStart="40dp"
+        android:layout_gravity="top|start"
+        android:background="@drawable/floating_circle_2"
+        android:alpha="0.15" />
+
+    <!-- Scrollable Profile Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="40dp"
+        android:backgroundTint="@color/white"
+        android:scrollbars="none"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="26dp"
+            android:layout_marginTop="60dp"
+            android:backgroundTint="@color/transparent"
+            android:gravity="center_horizontal">
+
+            <!-- Back button and title -->
+
+            <!-- Enhanced Profile Image Section -->
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/profile_image_container"
+                android:padding="8dp"
+                android:elevation="8dp"
+                android:layout_marginBottom="12dp">
+
+                <!-- Profile Image -->
+                <de.hdodenhof.circleimageview.CircleImageView
+                    android:id="@+id/imgProfile"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:src="@drawable/ic_profile"
+                    android:elevation="5dp"
+                    android:scaleType="centerCrop"
+                    app:civ_border_width="3dp"
+                    app:civ_border_color="@color/white" />
+
+                <!-- Online Status Indicator -->
+                <View
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_alignEnd="@id/imgProfile"
+                    android:layout_alignBottom="@id/imgProfile"
+                    android:layout_marginEnd="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:background="@drawable/status_online_indicator"
+                    android:elevation="10dp" />
+            </RelativeLayout>
+
+            <!-- Enhanced User Info -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/user_info_card_background"
+                android:padding="20dp"
+                android:layout_marginBottom="24dp"
+                android:elevation="3dp">
+
+                <!-- User Name & Email -->
+                <TextView
+                    android:id="@+id/tvUserName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="User Name"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/black"
+                    android:fontFamily="@font/poppins_bold"
+                    android:letterSpacing="0.02" />
+
+                <TextView
+                    android:id="@+id/tvUserEmail"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="user@gmail.com"
+                    android:textSize="14sp"
+                    android:textColor="@color/secondry2"
+                    android:fontFamily="@font/poppins_regular"
+                    />
+
+                <!-- Premium Badge -->
+
+            </LinearLayout>
+
+            <!-- Enhanced First CardView -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="8dp"
+                app:cardBackgroundColor="@color/white">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/profile_card_gradient"
+                    android:orientation="vertical"
+                    android:padding="6dp">
+
+                    <!-- Section Header -->
+
+                    <Button
+                        android:id="@+id/btnEditProfile"
+                        style="@style/ProfileButtonStyle"
+                        android:layout_weight="1"
+                        android:drawableRight="@drawable/arrow_forward"
+                        android:text="✏️ Edit Profile"
+                        />
+
+                    <!-- Elegant Divider -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@drawable/card_divider_gradient"
+                        android:layout_marginHorizontal="12dp"
+                        android:layout_marginVertical="2dp" />
+
+                    <Button
+                        android:id="@+id/btnNotifications"
+                        style="@style/ProfileButtonStyle"
+                        android:drawableRight="@drawable/arrow_forward"
+                        android:layout_weight="1"
+                        android:text="🔔 Notifications"
+                        />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Enhanced Second CardView -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="10dp"
+                android:layout_marginHorizontal="20dp"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="8dp"
+                app:cardBackgroundColor="@color/white">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/profile_card_gradient"
+                    android:orientation="vertical"
+                    android:padding="6dp">
+
+
+
+                    <Button
+                        android:id="@+id/btnSecurity"
+                        style="@style/ProfileButtonStyle"
+                        android:drawableRight="@drawable/arrow_forward"
+                        android:layout_weight="1"
+                        android:text="🛡️ Security"
+                        />
+
+                    <!-- Elegant Divider -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@drawable/card_divider_gradient"
+                        android:layout_marginHorizontal="12dp"
+                        android:layout_marginVertical="2dp" />
+
+                    <Button
+                        android:id="@+id/btnHelp"
+                        style="@style/ProfileButtonStyle"
+                        android:drawableRight="@drawable/arrow_forward"
+                        android:layout_weight="1"
+                        android:text="❓ Help &amp; Support"
+                        />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Enhanced Third CardView -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="8dp"
+                app:cardBackgroundColor="@color/white">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/profile_card_gradient"
+                    android:orientation="vertical"
+                    android:padding="6dp">
+
+                    <!-- Section Header -->
+                    <Button
+                        android:id="@+id/btnPrivacyPolicy"
+                        style="@style/ProfileButtonStyle"
+                        android:drawableRight="@drawable/arrow_forward"
+                        android:layout_weight="1"
+                        android:text="📋 Privacy Policy"
+                        />
+
+                    <!-- Elegant Divider -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@drawable/card_divider_gradient"
+                        android:layout_marginHorizontal="12dp"
+                        android:layout_marginVertical="2dp" />
+                    <Button
+                        android:id="@+id/btnLogout"
+                        style="@style/ProfileButtonStyle"
+                        android:text=" Logout"
+                        android:drawableLeft="@drawable/ic_logout"
+                        android:textColor="@color/black"
+
+                        android:elevation="4dp"
+                        android:fontFamily="@font/poppins_bold" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Enhanced Logout Card -->
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

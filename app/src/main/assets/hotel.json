@@ -1,0 +1,112 @@
+[
+  {
+    "title": "Serena Hotel",
+    "location": "Islamabad",
+    "imageUrl": "https://i.postimg.cc/sxXz7T6r/naran.jpg",
+    "price": 18000,
+    "rating": 4.8,
+    "roomsAvailable": 12,
+    "description": "Luxury stay with premium amenities.",
+    "date": "2025-06-25",
+    "visitors": 320,
+    "previewImages": [
+      "https://i.postimg.cc/Y2WzBhJc/fairy.jpg",
+      "https://i.postimg.cc/ZKdPMPZ7/neelum.jpg"
+    ]
+  },
+  {
+    "title": "PC Bhurban",
+    "location": "Murree",
+    "imageUrl": "https://i.postimg.cc/L5ddGpgq/chitral.jpg",
+    "price": 15000,
+    "rating": 4.6,
+    "roomsAvailable": 8,
+    "description": "A scenic escape in the hills.",
+    "date": "2025-07-05",
+    "visitors": 280,
+    "previewImages": [
+      "https://i.postimg.cc/kXbcKc6f/hunza.jpg",
+      "https://i.postimg.cc/pLpRjxzv/skardu.jpg"
+    ]
+  },
+  {
+    "title": "Eagle Nest Hotel",
+    "location": "Hunza",
+    "date": "2025-06-25",
+    "rating": 4.7,
+    "price": 22000,
+    "visitors": 95,
+    "days": 2,
+    "description": "Panoramic views of the Hunza valley, traditional architecture, peaceful stay.",
+    "imageUrl": "https://i.postimg.cc/tgD3wX3S/eaglenest.jpg",
+    "previewImages": [
+      "https://i.postimg.cc/NMfmb3X1/eag1.jpg",
+      "https://i.postimg.cc/Zqtz7FkM/eag2.jpg",
+      "https://i.postimg.cc/pdV6HtqF/eag3.jpg"
+    ]
+  },
+  {
+    "title": "Pine Park Hotel",
+    "location": "Shogran",
+    "date": "2025-07-01",
+    "rating": 4.4,
+    "price": 14000,
+    "visitors": 80,
+    "days": 1,
+    "description": "Surrounded by pine trees and scenic mountains, perfect for couples and families.",
+    "imageUrl": "https://i.postimg.cc/wB2p8scY/pinepark.jpg",
+    "previewImages": [
+      "https://i.postimg.cc/vTkTNHLH/pp1.jpg",
+      "https://i.postimg.cc/ncrF2kjk/pp2.jpg",
+      "https://i.postimg.cc/GtLfXSc6/pp3.jpg"
+    ]
+  },
+  {
+    "title": "Arcadian Sprucewoods",
+    "location": "Kaghan Valley",
+    "date": "2025-07-08",
+    "rating": 4.6,
+    "price": 17500,
+    "visitors": 110,
+    "days": 2,
+    "description": "Luxury chalets nestled in lush pine forests with premium service.",
+    "imageUrl": "https://i.postimg.cc/J4pRkKj2/arcadian.jpg",
+    "previewImages": [
+      "https://i.postimg.cc/44xdnXTn/ar1.jpg",
+      "https://i.postimg.cc/NfvTmk8Y/ar2.jpg",
+      "https://i.postimg.cc/k5cX3ntH/ar3.jpg"
+    ]
+  },
+  {
+    "title": "Hotel One Bhurban",
+    "location": "Murree",
+    "date": "2025-07-12",
+    "rating": 4.2,
+    "price": 13000,
+    "visitors": 150,
+    "days": 2,
+    "description": "Affordable yet comfortable stay near Patriata and Mall Road.",
+    "imageUrl": "https://i.postimg.cc/9f0J59MY/hotelone.jpg",
+    "previewImages": [
+      "https://i.postimg.cc/YC1C1vRZ/ho1.jpg",
+      "https://i.postimg.cc/BZcbtFSz/ho2.jpg",
+      "https://i.postimg.cc/59NsQCPM/ho3.jpg"
+    ]
+  },
+  {
+    "title": "Green Retreat Hotel",
+    "location": "Fairy Meadows",
+    "date": "2025-08-01",
+    "rating": 4.9,
+    "price": 30000,
+    "visitors": 60,
+    "days": 3,
+    "description": "Close to Nanga Parbat base camp, ideal for trekkers and nature lovers.",
+    "imageUrl": "https://i.postimg.cc/9XkZ5Pf9/greenretreat.jpg",
+    "previewImages": [
+      "https://i.postimg.cc/WbC2r4fv/gr1.jpg",
+      "https://i.postimg.cc/T2nCckzt/gr2.jpg",
+      "https://i.postimg.cc/cCyRL8r1/gr3.jpg"
+    ]
+  }
+]

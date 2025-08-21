@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">TourEase</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="home_fragment_title">Home</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="search_fragment_title">Search</string>
+    <string name="profile_fragment_title">Profile</string>
+    <string name="booking_fragment_title">Booking</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="default_web_client_id">519022616399-md71de135lslu54et4nn0jg20lsukb4l.apps.googleusercontent.com</string>
+
+
+    <string name="facebook_app_id">755937946961947</string>
+    <string name="fb_login_protocol_scheme">fb755937946961947</string>
+
+    <string name="facebook_client_token">919b65dfb2194b4244d4898dda71f85f</string>
+
+    <string name="slide_image">Intro slide image</string>
+    <!-- res/values/strings.xml -->
+    <string name="spinner_prompt">Select Date</string>
+
+</resources>

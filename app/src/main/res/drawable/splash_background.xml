@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Background color -->
+    <item android:drawable="@color/primary" />
+
+    <!-- Centered logo with custom size -->
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/ic_applogo"
+            android:width="300dp"
+            android:height="300dp" />
+    </item>
+
+</layer-list>

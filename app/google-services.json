@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "519022616399",
+    "project_id": "tourease-22761",
+    "storage_bucket": "tourease-22761.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:519022616399:android:c210a52d6c730c9b3caf3a",
+        "android_client_info": {
+          "package_name": "com.example.tourease"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "519022616399-1jbbttq3ejoe01qgin1di5l94mrdrncm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.tourease",
+            "certificate_hash": "96dd26a80167dceb6a962f78651640ca66e3d832"
+          }
+        },
+        {
+          "client_id": "519022616399-md71de135lslu54et4nn0jg20lsukb4l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxwx-AP9vCRigXN-4ffdB6K4vAfZHeEeA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "519022616399-md71de135lslu54et4nn0jg20lsukb4l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

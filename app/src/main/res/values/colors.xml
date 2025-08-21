@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#212121</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#19b65a</color>
+    <color name="primary_dark">#0c8c45</color>
+    <color name="light_green_bg">#E6F4EC</color>
+    <color name="section_bg">#F7FFF9</color>
+    <color name="border_green">#B2DFDB</color>
+    <color name="no_result_bg">#E0F2F1</color>
+
+    <color name="headerView">#E689E99F</color>
+<!--    <color name="primary">#FF543D</color>-->
+    <color name="primaryLight">#D019B65A</color>
+<!--    <color name="primaryLight">#6EFF0000</color>-->
+    <color name="red">#B4D00808</color>
+<!--    <color name="red">#D1FF0000</color>-->
+    <color name="redLight">#AF25C86A</color>
+<!--    <color name="redLight">#BAFF1E00</color>-->
+    <color name="secondry">#8F959E</color>
+    <color name="secondry2">#6F6B6B</color>
+
+        <color name="toolbar_color">#5C000000</color>
+    <color name="status_bar_color">#00FFFFFF</color>
+    <color name="accent_color">#FF4081</color>
+    <color name="backlight">#19BDBDBD</color>
+
+    <color name="accent">#FFC107</color>
+    <color name="transparent">#00FFC107</color>
+    <color name="greenLight">#6A00FF00</color>
+    <color name="green">#CC00FF00</color>
+    <color name="light_background">#E7F2E5</color>
+    <!-- Add these colors to your res/values/colors.xml -->
+
+    <!-- Premium Header Colors -->
+    <color name="premium_header_text">#1A1A1A</color>
+    <color name="header_subtitle">#80666666</color>
+    <color name="icon_premium_color">#667eea</color>
+
+    <!-- Welcome Section Colors -->
+    <color name="welcome_title_color">#FFFFFF</color>
+    <color name="welcome_subtitle_color">#E0FFFFFF</color>
+
+    <!-- Search Colors -->
+    <color name="search_card_bg_premium">#FFFFFF</color>
+    <color name="search_text_premium">#2C3E50</color>
+    <color name="search_hint_premium">#95A5A6</color>
+
+    <!-- Section Colors -->
+    <color name="section_title_premium">#2C3E50</color>
+    <color name="no_results_bg_premium">#F8F9FA</color>
+    <color name="no_results_text_premium">#5D6D7E</color>
+
+    <!-- Progress Colors -->
+    <color name="progress_premium_tint">#667eea</color>
+    <color name="progress_text_premium">#5D6D7E</color>
+
+    <!-- Shadow Colors -->
+    <color name="text_shadow">#40000000</color>
+    <color name="text_shadow_light">#20000000</color>
+
+    <!-- Existing colors that should remain -->
+<!--    <color name="secondry2">#808080</color>-->
+<!--    <color name="primary">#667eea</color>-->
+
+
+</resources>

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/newpassword"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:ignore="ExtraText">
+
+    <!-- Top Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:gravity="center_vertical"
+        android:layout_marginTop="50dp">
+
+        <ImageButton
+            android:id="@+id/backButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/arrow_back"
+            android:layout_marginHorizontal="20dp"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Verification"
+            android:textStyle="bold"
+            android:textSize="24sp"
+            android:textColor="@color/primary" />
+    </LinearLayout>
+
+    <!-- Main Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_marginHorizontal="30dp"
+        android:padding="24dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <!-- Headings -->
+        <TextView
+            android:id="@+id/heading"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:text="Enter 4-digit Code"
+            android:textColor="@color/black"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/emailNotice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="We sent a verification code to your email (username@gmail.com). Check your email and enter the code."
+            android:layout_marginTop="10dp"
+            android:textSize="14sp"
+            android:textColor="@color/secondry2"
+          />
+
+
+        <!-- OTP Inputs -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="20dp"
+            android:gravity="center">
+
+            <EditText
+                android:id="@+id/otp1"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:inputType="number"
+                android:maxLength="1"
+                android:textColor="@color/secondry2"
+                android:background="@drawable/rounded_input"
+                android:gravity="center"
+                android:textSize="18sp" />
+
+            <EditText
+                android:id="@+id/otp2"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="10dp"
+                android:inputType="number"
+                android:textColor="@color/secondry2"
+                android:background="@drawable/rounded_input"
+                android:maxLength="1"
+                android:gravity="center"
+                android:textSize="18sp" />
+
+            <EditText
+                android:id="@+id/otp3"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="10dp"
+                android:inputType="number"
+                android:textColor="@color/secondry2"
+                android:maxLength="1"
+                   android:background="@drawable/rounded_input"
+                android:gravity="center"
+                android:textSize="18sp" />
+
+            <EditText
+                android:id="@+id/otp4"
+                android:layout_width="50dp"
+                   android:background="@drawable/rounded_input"
+                android:layout_height="50dp"
+                android:layout_marginStart="10dp"
+                android:inputType="number"
+                android:textColor="@color/secondry2"
+                android:maxLength="1"
+                android:gravity="center"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <!-- Verify Button -->
+
+
+        <!-- Didn't Receive Email? -->
+        <TextView
+            android:id="@+id/didntReceiveText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="@color/secondry2"
+            android:text="Didn't receive the email?"
+            android:textSize="14sp" />
+
+        <!-- Countdown Text -->
+        <TextView
+            android:id="@+id/countdownText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="You can resend the code in 60 seconds"
+            android:textSize="14sp"
+            android:textColor="@color/secondry2"
+            android:layout_marginTop="4dp" />
+
+        <!-- Resend Button -->
+        <Button
+            android:id="@+id/resendButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Resend Code"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/secondry"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/verifyButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Verify"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/primary"
+            android:layout_marginTop="40dp" />
+    </LinearLayout>
+</RelativeLayout>

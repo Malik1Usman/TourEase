@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:id="@+id/cardContainer"
+    android:layout_height="100dp"
+    android:layout_margin="5dp"
+    android:scaleX="1.0"
+    android:elevation="4dp"
+    android:scaleY="1.0"
+    android:transitionName="zoomCard"
+    app:cardCornerRadius="10dp"
+    android:background="@color/white"
+
+    app:cardElevation="5dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:background="@color/white"
+        android:gravity="center_vertical">
+
+        <!-- Left: Image -->
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/imgHotel"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="10dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/bg1"
+            app:shapeAppearanceOverlay="@style/RoundedImageStyle" />
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+
+    >
+
+
+        <!-- Center: Details -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <TextView
+                android:id="@+id/tvHotelTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:text="Step Inn Guest House..."
+                android:textSize="16sp"
+                android:textColor="@color/black"
+                android:fontFamily="@font/poppins_bold" />
+
+
+            <TextView
+                android:id="@+id/tvHotelLocation"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Skardu, Pakistan"
+                android:textSize="14sp"
+                android:fontFamily="@font/poppins_regular"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:textColor="@color/secondry2"
+           />
+
+
+
+
+
+                <TextView
+                    android:id="@+id/tvRating"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="4.5"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textColor="@color/black"
+
+                     />
+
+
+
+
+        </LinearLayout>
+    <ImageButton
+        android:id="@+id/btnHotalBookmark"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+
+        android:layout_margin="10dp"
+        android:background="@android:color/transparent"
+
+        android:src="@drawable/ic_bookmark_border"
+
+        app:tint="@color/secondry2" />
+  <LinearLayout
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_alignParentEnd="true"
+      android:layout_alignParentBottom="true"
+      android:orientation="vertical"
+      android:layout_margin="10dp"
+
+   >
+
+      <TextView
+          android:id="@+id/tv_HotelPrice"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="Price"
+          android:fontFamily="@font/poppins_bold"
+
+          android:textColor="@color/primary"
+
+          android:textSize="14sp" />
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="/Night"
+          android:fontFamily="@font/poppins_regular"
+          android:layout_gravity="end"
+          android:textColor="@color/secondry2"
+
+          android:textSize="8sp" />
+
+      <!-- Right: Bookmark Button -->
+
+   </LinearLayout>
+
+</RelativeLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
